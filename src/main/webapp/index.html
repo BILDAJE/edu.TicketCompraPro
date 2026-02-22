@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Carrito</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="grid">
+
+  
+  <div class="col">
+    <div class="card">
+      <img src="img/lechuga.jpg" alt="Lechuga">
+      <h3>Lechuga</h3>
+      <button id="btn1">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/zanahoria.jpg" alt="Zanahoria">
+      <h3>Zanahoria</h3>
+      <button id="btn2">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/cebolla.jpg" alt="Cebolla">
+      <h3>Cebolla</h3>
+      <button id="btn3">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/pimiento.jpg" alt="Pimiento">
+      <h3>Pimiento</h3>
+      <button id="btn4">Agregar</button>
+    </div>
+  </div>
+
+  
+  <div class="col">
+    <div class="card">
+      <img src="img/manzana.jpg" alt="Manzana">
+      <h3>Manzana</h3>
+      <button id="btn5">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/pera.jpg" alt="Pera">
+      <h3>Pera</h3>
+      <button id="btn6">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/platano.jpg" alt="Plátano">
+      <h3>Plátano</h3>
+      <button id="btn7">Agregar</button>
+    </div>
+
+    <div class="card">
+      <img src="img/naranja.jpg" alt="Naranja">
+      <h3>Naranja</h3>
+      <button id="btn8">Agregar</button>
+    </div>
+  </div>
+
+  
+  <div class="ticket">
+    <h2>Ticket de la compra</h2>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Producto</th>
+          <th>Cantidad</th>
+          <th>Coste</th>
+        </tr>
+      </thead>
+
+      <tbody id="tbodyTicket">
+      </tbody>
+
+      <tfoot>
+        <tr>
+          <th colspan="2">TOTAL</th>
+          <td id="totalFinal"></td>
+        </tr>
+      </tfoot>
+    </table>
+  </div>
+
+</div>
+
+<script src="scripts.js"></script>
+</body>
+</html>
